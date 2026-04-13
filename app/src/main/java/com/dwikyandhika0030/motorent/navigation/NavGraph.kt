@@ -1,8 +1,11 @@
-package com.dwikyandhika0030.motorent
+package com.dwikyandhika0030.motorent.navigation
 
 import androidx.compose.runtime.Composable
 import androidx.navigation.NavHostController
 import androidx.navigation.compose.*
+import com.dwikyandhika0030.motorent.ui.screen.HomeScreen
+import com.dwikyandhika0030.motorent.ui.screen.ResultScreen
+import com.dwikyandhika0030.motorent.ui.screen.AboutScreen
 
 @Composable
 fun NavGraph(navController: NavHostController) {
@@ -12,12 +15,12 @@ fun NavGraph(navController: NavHostController) {
         startDestination = "home"
     ) {
 
-        // SCREEN 1
+
         composable("home") {
             HomeScreen(navController)
         }
 
-        // SCREEN 2
+
         composable("result/{nama}/{motor}/{hari}/{total}") {
 
             val nama = it.arguments?.getString("nama") ?: ""
@@ -25,7 +28,12 @@ fun NavGraph(navController: NavHostController) {
             val hari = it.arguments?.getString("hari") ?: ""
             val total = it.arguments?.getString("total") ?: ""
 
-            ResultScreen(nama, motor, hari, total)
+            ResultScreen(navController, nama, motor, hari, total)
+        }
+
+
+        composable("about") {
+            AboutScreen(navController)
         }
     }
 }
