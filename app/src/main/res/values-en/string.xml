@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MotoRent</string>
+    <string name="title">Motor Rental</string>
+    <string name="nama">Name</string>
+    <string name="hari">Rental Days</string>
+    <string name="pilih_motor">Choose Motor</string>
+    <string name="hitung">Calculate</string>
+</resources>

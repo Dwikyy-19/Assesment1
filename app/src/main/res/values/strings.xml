@@ -1,3 +1,8 @@
 <resources>
-    <string name="app_name">MotoRent</string>
+    <string name="app_name">Sewa Motor</string>
+    <string name="title">Rental Motor</string>
+    <string name="nama">Nama</string>
+    <string name="hari">Lama Sewa (hari)</string>
+    <string name="pilih_motor">Pilih Motor</string>
+    <string name="hitung">Hitung</string>
 </resources>
